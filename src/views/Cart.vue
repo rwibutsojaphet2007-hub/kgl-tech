@@ -12,7 +12,9 @@
                 {{ cartItems.length }} items
               </span>
             </div>
-            <p v-if="!cartItems.length" class="text-gray-500">Your cart is empty</p>
+
+          
+
           </div>
 
           <div v-if="cartItems.length" class="divide-y divide-gray-200">
@@ -91,8 +93,12 @@
           </div>
         </div>
 
+
+
         <div v-else class="text-center py-24">
+
           <div class="max-w-md mx-auto p-12 bg-white rounded-2xl shadow-xl">
+
             <svg class="w-24 h-24 text-gray-400 mx-auto mb-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 13V6a2 2 0 00-2-2H6a2 2 0 00-2 2v7m16 0v5a2 2 0 01-2 2H6a2 2 0 01-2-2v-5m16 0h-2M4 13h2m13.5-5.5l-2 2.5L17 11l-2-2.5"></path>
             </svg>
